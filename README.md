@@ -39,13 +39,14 @@ Wiktionary publishes new dumps about twice a month. A daily [GitHub Actions work
 The list below links each published dictionary to its release; the workflow updates it after every build.
 
 <!-- dictionaries:start (written by .github/scripts/update_readme.py) -->
-477 dictionaries, grouped by the language of their words:
+518 dictionaries, grouped by the language of their words:
 
-<details><summary><img src="assets/flags/eu.svg" width="20" alt=""> Basque (8)</summary>
+<details><summary><img src="assets/flags/eu.svg" width="20" alt=""> Basque (9)</summary>
 
 - <img src="assets/flags/eu.svg" width="20" alt=""> [Monolingual](https://github.com/6801318d8d/inkdict/releases/tag/dict-eu-eu-20261201) (2026-12-01 dump)
 - <img src="assets/flags/ca.svg" width="20" alt=""> [Basque-Catalan](https://github.com/6801318d8d/inkdict/releases/tag/dict-eu-ca-20261201) (2026-12-01 dump)
 - <img src="assets/flags/en.svg" width="20" alt=""> [Basque-English](https://github.com/6801318d8d/inkdict/releases/tag/dict-eu-en-20261201) (2026-12-01 dump)
+- <img src="assets/flags/fr.svg" width="20" alt=""> [Basque-French](https://github.com/6801318d8d/inkdict/releases/tag/dict-eu-fr-20261201) (2026-12-01 dump)
 - <img src="assets/flags/mg.svg" width="20" alt=""> [Basque-Malagasy](https://github.com/6801318d8d/inkdict/releases/tag/dict-eu-mg-20261201) (2026-12-01 dump)
 - <img src="assets/flags/pl.svg" width="20" alt=""> [Basque-Polish](https://github.com/6801318d8d/inkdict/releases/tag/dict-eu-pl-20261201) (2026-12-01 dump)
 - <img src="assets/flags/pt.svg" width="20" alt=""> [Basque-Portuguese](https://github.com/6801318d8d/inkdict/releases/tag/dict-eu-pt-20261201) (2026-12-01 dump)
@@ -54,7 +55,7 @@ The list below links each published dictionary to its release; the workflow upda
 
 </details>
 
-<details><summary><img src="assets/flags/bg.svg" width="20" alt=""> Bulgarian (10)</summary>
+<details><summary><img src="assets/flags/bg.svg" width="20" alt=""> Bulgarian (11)</summary>
 
 - <img src="assets/flags/bg.svg" width="20" alt=""> [Monolingual](https://github.com/6801318d8d/inkdict/releases/tag/dict-bg-bg-20261201) (2026-12-01 dump)
 - <img src="assets/flags/en.svg" width="20" alt=""> [Bulgarian-English](https://github.com/6801318d8d/inkdict/releases/tag/dict-bg-en-20261201) (2026-12-01 dump)
@@ -66,10 +67,11 @@ The list below links each published dictionary to its release; the workflow upda
 - <img src="assets/flags/mg.svg" width="20" alt=""> [Bulgarian-Malagasy](https://github.com/6801318d8d/inkdict/releases/tag/dict-bg-mg-20261201) (2026-12-01 dump)
 - <img src="assets/flags/pl.svg" width="20" alt=""> [Bulgarian-Polish](https://github.com/6801318d8d/inkdict/releases/tag/dict-bg-pl-20261201) (2026-12-01 dump)
 - <img src="assets/flags/ru.svg" width="20" alt=""> [Bulgarian-Russian](https://github.com/6801318d8d/inkdict/releases/tag/dict-bg-ru-20261201) (2026-12-01 dump)
+- <img src="assets/flags/tr.svg" width="20" alt=""> [Bulgarian-Turkish](https://github.com/6801318d8d/inkdict/releases/tag/dict-bg-tr-20261201) (2026-12-01 dump)
 
 </details>
 
-<details><summary><img src="assets/flags/ca.svg" width="20" alt=""> Catalan (17)</summary>
+<details><summary><img src="assets/flags/ca.svg" width="20" alt=""> Catalan (18)</summary>
 
 - <img src="assets/flags/ca.svg" width="20" alt=""> [Monolingual](https://github.com/6801318d8d/inkdict/releases/tag/dict-ca-ca-20261201) (2026-12-01 dump)
 - <img src="assets/flags/eu.svg" width="20" alt=""> [Catalan-Basque](https://github.com/6801318d8d/inkdict/releases/tag/dict-ca-eu-20261201) (2026-12-01 dump)
@@ -78,6 +80,7 @@ The list below links each published dictionary to its release; the workflow upda
 - <img src="assets/flags/en.svg" width="20" alt=""> [Catalan-English](https://github.com/6801318d8d/inkdict/releases/tag/dict-ca-en-20261201) (2026-12-01 dump)
 - <img src="assets/flags/eo.svg" width="20" alt=""> [Catalan-Esperanto](https://github.com/6801318d8d/inkdict/releases/tag/dict-ca-eo-20261201) (2026-12-01 dump)
 - <img src="assets/flags/fi.svg" width="20" alt=""> [Catalan-Finnish](https://github.com/6801318d8d/inkdict/releases/tag/dict-ca-fi-20261201) (2026-12-01 dump)
+- <img src="assets/flags/fr.svg" width="20" alt=""> [Catalan-French](https://github.com/6801318d8d/inkdict/releases/tag/dict-ca-fr-20261201) (2026-12-01 dump)
 - <img src="assets/flags/de.svg" width="20" alt=""> [Catalan-German](https://github.com/6801318d8d/inkdict/releases/tag/dict-ca-de-20261201) (2026-12-01 dump)
 - <img src="assets/flags/ja.svg" width="20" alt=""> [Catalan-Japanese](https://github.com/6801318d8d/inkdict/releases/tag/dict-ca-ja-20261201) (2026-12-01 dump)
 - <img src="assets/flags/lt.svg" width="20" alt=""> [Catalan-Lithuanian](https://github.com/6801318d8d/inkdict/releases/tag/dict-ca-lt-20261201) (2026-12-01 dump)
@@ -91,10 +94,11 @@ The list below links each published dictionary to its release; the workflow upda
 
 </details>
 
-<details><summary><img src="assets/flags/zh.svg" width="20" alt=""> Chinese (9)</summary>
+<details><summary><img src="assets/flags/zh.svg" width="20" alt=""> Chinese (11)</summary>
 
 - <img src="assets/flags/zh.svg" width="20" alt=""> [Monolingual](https://github.com/6801318d8d/inkdict/releases/tag/dict-zh-zh-20261201) (2026-12-01 dump)
 - <img src="assets/flags/en.svg" width="20" alt=""> [Chinese-English](https://github.com/6801318d8d/inkdict/releases/tag/dict-zh-en-20261201) (2026-12-01 dump)
+- <img src="assets/flags/fr.svg" width="20" alt=""> [Chinese-French](https://github.com/6801318d8d/inkdict/releases/tag/dict-zh-fr-20261201) (2026-12-01 dump)
 - <img src="assets/flags/it.svg" width="20" alt=""> [Chinese-Italian](https://github.com/6801318d8d/inkdict/releases/tag/dict-zh-it-20261201) (2026-12-01 dump)
 - <img src="assets/flags/ja.svg" width="20" alt=""> [Chinese-Japanese](https://github.com/6801318d8d/inkdict/releases/tag/dict-zh-ja-20261201) (2026-12-01 dump)
 - <img src="assets/flags/ko.svg" width="20" alt=""> [Chinese-Korean](https://github.com/6801318d8d/inkdict/releases/tag/dict-zh-ko-20261201) (2026-12-01 dump)
@@ -102,10 +106,11 @@ The list below links each published dictionary to its release; the workflow upda
 - <img src="assets/flags/pl.svg" width="20" alt=""> [Chinese-Polish](https://github.com/6801318d8d/inkdict/releases/tag/dict-zh-pl-20261201) (2026-12-01 dump)
 - <img src="assets/flags/pt.svg" width="20" alt=""> [Chinese-Portuguese](https://github.com/6801318d8d/inkdict/releases/tag/dict-zh-pt-20261201) (2026-12-01 dump)
 - <img src="assets/flags/ro.svg" width="20" alt=""> [Chinese-Romanian](https://github.com/6801318d8d/inkdict/releases/tag/dict-zh-ro-20261201) (2026-12-01 dump)
+- <img src="assets/flags/tr.svg" width="20" alt=""> [Chinese-Turkish](https://github.com/6801318d8d/inkdict/releases/tag/dict-zh-tr-20261201) (2026-12-01 dump)
 
 </details>
 
-<details><summary><img src="assets/flags/cs.svg" width="20" alt=""> Czech (17)</summary>
+<details><summary><img src="assets/flags/cs.svg" width="20" alt=""> Czech (19)</summary>
 
 - <img src="assets/flags/cs.svg" width="20" alt=""> [Monolingual](https://github.com/6801318d8d/inkdict/releases/tag/dict-cs-cs-20261201) (2026-12-01 dump)
 - <img src="assets/flags/eu.svg" width="20" alt=""> [Czech-Basque](https://github.com/6801318d8d/inkdict/releases/tag/dict-cs-eu-20261201) (2026-12-01 dump)
@@ -113,6 +118,7 @@ The list below links each published dictionary to its release; the workflow upda
 - <img src="assets/flags/nl.svg" width="20" alt=""> [Czech-Dutch](https://github.com/6801318d8d/inkdict/releases/tag/dict-cs-nl-20261201) (2026-12-01 dump)
 - <img src="assets/flags/en.svg" width="20" alt=""> [Czech-English](https://github.com/6801318d8d/inkdict/releases/tag/dict-cs-en-20261201) (2026-12-01 dump)
 - <img src="assets/flags/fi.svg" width="20" alt=""> [Czech-Finnish](https://github.com/6801318d8d/inkdict/releases/tag/dict-cs-fi-20261201) (2026-12-01 dump)
+- <img src="assets/flags/fr.svg" width="20" alt=""> [Czech-French](https://github.com/6801318d8d/inkdict/releases/tag/dict-cs-fr-20261201) (2026-12-01 dump)
 - <img src="assets/flags/el.svg" width="20" alt=""> [Czech-Greek](https://github.com/6801318d8d/inkdict/releases/tag/dict-cs-el-20261201) (2026-12-01 dump)
 - <img src="assets/flags/it.svg" width="20" alt=""> [Czech-Italian](https://github.com/6801318d8d/inkdict/releases/tag/dict-cs-it-20261201) (2026-12-01 dump)
 - <img src="assets/flags/ja.svg" width="20" alt=""> [Czech-Japanese](https://github.com/6801318d8d/inkdict/releases/tag/dict-cs-ja-20261201) (2026-12-01 dump)
@@ -124,10 +130,11 @@ The list below links each published dictionary to its release; the workflow upda
 - <img src="assets/flags/ro.svg" width="20" alt=""> [Czech-Romanian](https://github.com/6801318d8d/inkdict/releases/tag/dict-cs-ro-20261201) (2026-12-01 dump)
 - <img src="assets/flags/ru.svg" width="20" alt=""> [Czech-Russian](https://github.com/6801318d8d/inkdict/releases/tag/dict-cs-ru-20261201) (2026-12-01 dump)
 - <img src="assets/flags/sv.svg" width="20" alt=""> [Czech-Swedish](https://github.com/6801318d8d/inkdict/releases/tag/dict-cs-sv-20261201) (2026-12-01 dump)
+- <img src="assets/flags/tr.svg" width="20" alt=""> [Czech-Turkish](https://github.com/6801318d8d/inkdict/releases/tag/dict-cs-tr-20261201) (2026-12-01 dump)
 
 </details>
 
-<details><summary><img src="assets/flags/da.svg" width="20" alt=""> Danish (18)</summary>
+<details><summary><img src="assets/flags/da.svg" width="20" alt=""> Danish (19)</summary>
 
 - <img src="assets/flags/da.svg" width="20" alt=""> [Monolingual](https://github.com/6801318d8d/inkdict/releases/tag/dict-da-da-20261201) (2026-12-01 dump)
 - <img src="assets/flags/zh.svg" width="20" alt=""> [Danish-Chinese](https://github.com/6801318d8d/inkdict/releases/tag/dict-da-zh-20261201) (2026-12-01 dump)
@@ -147,10 +154,11 @@ The list below links each published dictionary to its release; the workflow upda
 - <img src="assets/flags/ru.svg" width="20" alt=""> [Danish-Russian](https://github.com/6801318d8d/inkdict/releases/tag/dict-da-ru-20261201) (2026-12-01 dump)
 - <img src="assets/flags/sv.svg" width="20" alt=""> [Danish-Swedish](https://github.com/6801318d8d/inkdict/releases/tag/dict-da-sv-20261201) (2026-12-01 dump)
 - <img src="assets/flags/th.svg" width="20" alt=""> [Danish-Thai](https://github.com/6801318d8d/inkdict/releases/tag/dict-da-th-20261201) (2026-12-01 dump)
+- <img src="assets/flags/tr.svg" width="20" alt=""> [Danish-Turkish](https://github.com/6801318d8d/inkdict/releases/tag/dict-da-tr-20261201) (2026-12-01 dump)
 
 </details>
 
-<details><summary><img src="assets/flags/nl.svg" width="20" alt=""> Dutch (21)</summary>
+<details><summary><img src="assets/flags/nl.svg" width="20" alt=""> Dutch (23)</summary>
 
 - <img src="assets/flags/nl.svg" width="20" alt=""> [Monolingual](https://github.com/6801318d8d/inkdict/releases/tag/dict-nl-nl-20261201) (2026-12-01 dump)
 - <img src="assets/flags/eu.svg" width="20" alt=""> [Dutch-Basque](https://github.com/6801318d8d/inkdict/releases/tag/dict-nl-eu-20261201) (2026-12-01 dump)
@@ -161,6 +169,7 @@ The list below links each published dictionary to its release; the workflow upda
 - <img src="assets/flags/en.svg" width="20" alt=""> [Dutch-English](https://github.com/6801318d8d/inkdict/releases/tag/dict-nl-en-20261201) (2026-12-01 dump)
 - <img src="assets/flags/eo.svg" width="20" alt=""> [Dutch-Esperanto](https://github.com/6801318d8d/inkdict/releases/tag/dict-nl-eo-20261201) (2026-12-01 dump)
 - <img src="assets/flags/fi.svg" width="20" alt=""> [Dutch-Finnish](https://github.com/6801318d8d/inkdict/releases/tag/dict-nl-fi-20261201) (2026-12-01 dump)
+- <img src="assets/flags/fr.svg" width="20" alt=""> [Dutch-French](https://github.com/6801318d8d/inkdict/releases/tag/dict-nl-fr-20261201) (2026-12-01 dump)
 - <img src="assets/flags/el.svg" width="20" alt=""> [Dutch-Greek](https://github.com/6801318d8d/inkdict/releases/tag/dict-nl-el-20261201) (2026-12-01 dump)
 - <img src="assets/flags/it.svg" width="20" alt=""> [Dutch-Italian](https://github.com/6801318d8d/inkdict/releases/tag/dict-nl-it-20261201) (2026-12-01 dump)
 - <img src="assets/flags/ja.svg" width="20" alt=""> [Dutch-Japanese](https://github.com/6801318d8d/inkdict/releases/tag/dict-nl-ja-20261201) (2026-12-01 dump)
@@ -173,10 +182,11 @@ The list below links each published dictionary to its release; the workflow upda
 - <img src="assets/flags/ru.svg" width="20" alt=""> [Dutch-Russian](https://github.com/6801318d8d/inkdict/releases/tag/dict-nl-ru-20261201) (2026-12-01 dump)
 - <img src="assets/flags/es.svg" width="20" alt=""> [Dutch-Spanish](https://github.com/6801318d8d/inkdict/releases/tag/dict-nl-es-20261201) (2026-12-01 dump)
 - <img src="assets/flags/sv.svg" width="20" alt=""> [Dutch-Swedish](https://github.com/6801318d8d/inkdict/releases/tag/dict-nl-sv-20261201) (2026-12-01 dump)
+- <img src="assets/flags/tr.svg" width="20" alt=""> [Dutch-Turkish](https://github.com/6801318d8d/inkdict/releases/tag/dict-nl-tr-20261201) (2026-12-01 dump)
 
 </details>
 
-<details><summary><img src="assets/flags/en.svg" width="20" alt=""> English (26)</summary>
+<details><summary><img src="assets/flags/en.svg" width="20" alt=""> English (28)</summary>
 
 - <img src="assets/flags/en.svg" width="20" alt=""> [Monolingual](https://github.com/6801318d8d/inkdict/releases/tag/dict-en-en-20261201) (2026-12-01 dump)
 - <img src="assets/flags/eu.svg" width="20" alt=""> [English-Basque](https://github.com/6801318d8d/inkdict/releases/tag/dict-en-eu-20261201) (2026-12-01 dump)
@@ -188,6 +198,7 @@ The list below links each published dictionary to its release; the workflow upda
 - <img src="assets/flags/nl.svg" width="20" alt=""> [English-Dutch](https://github.com/6801318d8d/inkdict/releases/tag/dict-en-nl-20261201) (2026-12-01 dump)
 - <img src="assets/flags/eo.svg" width="20" alt=""> [English-Esperanto](https://github.com/6801318d8d/inkdict/releases/tag/dict-en-eo-20261201) (2026-12-01 dump)
 - <img src="assets/flags/fi.svg" width="20" alt=""> [English-Finnish](https://github.com/6801318d8d/inkdict/releases/tag/dict-en-fi-20261201) (2026-12-01 dump)
+- <img src="assets/flags/fr.svg" width="20" alt=""> [English-French](https://github.com/6801318d8d/inkdict/releases/tag/dict-en-fr-20261201) (2026-12-01 dump)
 - <img src="assets/flags/de.svg" width="20" alt=""> [English-German](https://github.com/6801318d8d/inkdict/releases/tag/dict-en-de-20261201) (2026-12-01 dump)
 - <img src="assets/flags/el.svg" width="20" alt=""> [English-Greek](https://github.com/6801318d8d/inkdict/releases/tag/dict-en-el-20261201) (2026-12-01 dump)
 - <img src="assets/flags/it.svg" width="20" alt=""> [English-Italian](https://github.com/6801318d8d/inkdict/releases/tag/dict-en-it-20261201) (2026-12-01 dump)
@@ -203,11 +214,12 @@ The list below links each published dictionary to its release; the workflow upda
 - <img src="assets/flags/es.svg" width="20" alt=""> [English-Spanish](https://github.com/6801318d8d/inkdict/releases/tag/dict-en-es-20261201) (2026-12-01 dump)
 - <img src="assets/flags/sv.svg" width="20" alt=""> [English-Swedish](https://github.com/6801318d8d/inkdict/releases/tag/dict-en-sv-20261201) (2026-12-01 dump)
 - <img src="assets/flags/th.svg" width="20" alt=""> [English-Thai](https://github.com/6801318d8d/inkdict/releases/tag/dict-en-th-20261201) (2026-12-01 dump)
+- <img src="assets/flags/tr.svg" width="20" alt=""> [English-Turkish](https://github.com/6801318d8d/inkdict/releases/tag/dict-en-tr-20261201) (2026-12-01 dump)
 - <img src="assets/flags/uk.svg" width="20" alt=""> [English-Ukrainian](https://github.com/6801318d8d/inkdict/releases/tag/dict-en-uk-20261201) (2026-12-01 dump)
 
 </details>
 
-<details><summary><img src="assets/flags/eo.svg" width="20" alt=""> Esperanto (20)</summary>
+<details><summary><img src="assets/flags/eo.svg" width="20" alt=""> Esperanto (22)</summary>
 
 - <img src="assets/flags/eo.svg" width="20" alt=""> [Monolingual](https://github.com/6801318d8d/inkdict/releases/tag/dict-eo-eo-20261201) (2026-12-01 dump)
 - <img src="assets/flags/ca.svg" width="20" alt=""> [Esperanto-Catalan](https://github.com/6801318d8d/inkdict/releases/tag/dict-eo-ca-20261201) (2026-12-01 dump)
@@ -216,6 +228,7 @@ The list below links each published dictionary to its release; the workflow upda
 - <img src="assets/flags/nl.svg" width="20" alt=""> [Esperanto-Dutch](https://github.com/6801318d8d/inkdict/releases/tag/dict-eo-nl-20261201) (2026-12-01 dump)
 - <img src="assets/flags/en.svg" width="20" alt=""> [Esperanto-English](https://github.com/6801318d8d/inkdict/releases/tag/dict-eo-en-20261201) (2026-12-01 dump)
 - <img src="assets/flags/fi.svg" width="20" alt=""> [Esperanto-Finnish](https://github.com/6801318d8d/inkdict/releases/tag/dict-eo-fi-20261201) (2026-12-01 dump)
+- <img src="assets/flags/fr.svg" width="20" alt=""> [Esperanto-French](https://github.com/6801318d8d/inkdict/releases/tag/dict-eo-fr-20261201) (2026-12-01 dump)
 - <img src="assets/flags/de.svg" width="20" alt=""> [Esperanto-German](https://github.com/6801318d8d/inkdict/releases/tag/dict-eo-de-20261201) (2026-12-01 dump)
 - <img src="assets/flags/el.svg" width="20" alt=""> [Esperanto-Greek](https://github.com/6801318d8d/inkdict/releases/tag/dict-eo-el-20261201) (2026-12-01 dump)
 - <img src="assets/flags/it.svg" width="20" alt=""> [Esperanto-Italian](https://github.com/6801318d8d/inkdict/releases/tag/dict-eo-it-20261201) (2026-12-01 dump)
@@ -229,10 +242,11 @@ The list below links each published dictionary to its release; the workflow upda
 - <img src="assets/flags/es.svg" width="20" alt=""> [Esperanto-Spanish](https://github.com/6801318d8d/inkdict/releases/tag/dict-eo-es-20261201) (2026-12-01 dump)
 - <img src="assets/flags/sv.svg" width="20" alt=""> [Esperanto-Swedish](https://github.com/6801318d8d/inkdict/releases/tag/dict-eo-sv-20261201) (2026-12-01 dump)
 - <img src="assets/flags/th.svg" width="20" alt=""> [Esperanto-Thai](https://github.com/6801318d8d/inkdict/releases/tag/dict-eo-th-20261201) (2026-12-01 dump)
+- <img src="assets/flags/tr.svg" width="20" alt=""> [Esperanto-Turkish](https://github.com/6801318d8d/inkdict/releases/tag/dict-eo-tr-20261201) (2026-12-01 dump)
 
 </details>
 
-<details><summary><img src="assets/flags/fi.svg" width="20" alt=""> Finnish (19)</summary>
+<details><summary><img src="assets/flags/fi.svg" width="20" alt=""> Finnish (21)</summary>
 
 - <img src="assets/flags/fi.svg" width="20" alt=""> [Monolingual](https://github.com/6801318d8d/inkdict/releases/tag/dict-fi-fi-20261201) (2026-12-01 dump)
 - <img src="assets/flags/eu.svg" width="20" alt=""> [Finnish-Basque](https://github.com/6801318d8d/inkdict/releases/tag/dict-fi-eu-20261201) (2026-12-01 dump)
@@ -241,6 +255,7 @@ The list below links each published dictionary to its release; the workflow upda
 - <img src="assets/flags/da.svg" width="20" alt=""> [Finnish-Danish](https://github.com/6801318d8d/inkdict/releases/tag/dict-fi-da-20261201) (2026-12-01 dump)
 - <img src="assets/flags/en.svg" width="20" alt=""> [Finnish-English](https://github.com/6801318d8d/inkdict/releases/tag/dict-fi-en-20261201) (2026-12-01 dump)
 - <img src="assets/flags/eo.svg" width="20" alt=""> [Finnish-Esperanto](https://github.com/6801318d8d/inkdict/releases/tag/dict-fi-eo-20261201) (2026-12-01 dump)
+- <img src="assets/flags/fr.svg" width="20" alt=""> [Finnish-French](https://github.com/6801318d8d/inkdict/releases/tag/dict-fi-fr-20261201) (2026-12-01 dump)
 - <img src="assets/flags/de.svg" width="20" alt=""> [Finnish-German](https://github.com/6801318d8d/inkdict/releases/tag/dict-fi-de-20261201) (2026-12-01 dump)
 - <img src="assets/flags/el.svg" width="20" alt=""> [Finnish-Greek](https://github.com/6801318d8d/inkdict/releases/tag/dict-fi-el-20261201) (2026-12-01 dump)
 - <img src="assets/flags/it.svg" width="20" alt=""> [Finnish-Italian](https://github.com/6801318d8d/inkdict/releases/tag/dict-fi-it-20261201) (2026-12-01 dump)
@@ -253,11 +268,13 @@ The list below links each published dictionary to its release; the workflow upda
 - <img src="assets/flags/ro.svg" width="20" alt=""> [Finnish-Romanian](https://github.com/6801318d8d/inkdict/releases/tag/dict-fi-ro-20261201) (2026-12-01 dump)
 - <img src="assets/flags/ru.svg" width="20" alt=""> [Finnish-Russian](https://github.com/6801318d8d/inkdict/releases/tag/dict-fi-ru-20261201) (2026-12-01 dump)
 - <img src="assets/flags/sv.svg" width="20" alt=""> [Finnish-Swedish](https://github.com/6801318d8d/inkdict/releases/tag/dict-fi-sv-20261201) (2026-12-01 dump)
+- <img src="assets/flags/tr.svg" width="20" alt=""> [Finnish-Turkish](https://github.com/6801318d8d/inkdict/releases/tag/dict-fi-tr-20261201) (2026-12-01 dump)
 
 </details>
 
-<details><summary><img src="assets/flags/fr.svg" width="20" alt=""> French (23)</summary>
+<details><summary><img src="assets/flags/fr.svg" width="20" alt=""> French (25)</summary>
 
+- <img src="assets/flags/fr.svg" width="20" alt=""> [Monolingual](https://github.com/6801318d8d/inkdict/releases/tag/dict-fr-fr-20261201) (2026-12-01 dump)
 - <img src="assets/flags/eu.svg" width="20" alt=""> [French-Basque](https://github.com/6801318d8d/inkdict/releases/tag/dict-fr-eu-20261201) (2026-12-01 dump)
 - <img src="assets/flags/ca.svg" width="20" alt=""> [French-Catalan](https://github.com/6801318d8d/inkdict/releases/tag/dict-fr-ca-20261201) (2026-12-01 dump)
 - <img src="assets/flags/zh.svg" width="20" alt=""> [French-Chinese](https://github.com/6801318d8d/inkdict/releases/tag/dict-fr-zh-20261201) (2026-12-01 dump)
@@ -281,10 +298,11 @@ The list below links each published dictionary to its release; the workflow upda
 - <img src="assets/flags/ru.svg" width="20" alt=""> [French-Russian](https://github.com/6801318d8d/inkdict/releases/tag/dict-fr-ru-20261201) (2026-12-01 dump)
 - <img src="assets/flags/es.svg" width="20" alt=""> [French-Spanish](https://github.com/6801318d8d/inkdict/releases/tag/dict-fr-es-20261201) (2026-12-01 dump)
 - <img src="assets/flags/sv.svg" width="20" alt=""> [French-Swedish](https://github.com/6801318d8d/inkdict/releases/tag/dict-fr-sv-20261201) (2026-12-01 dump)
+- <img src="assets/flags/tr.svg" width="20" alt=""> [French-Turkish](https://github.com/6801318d8d/inkdict/releases/tag/dict-fr-tr-20261201) (2026-12-01 dump)
 
 </details>
 
-<details><summary><img src="assets/flags/de.svg" width="20" alt=""> German (25)</summary>
+<details><summary><img src="assets/flags/de.svg" width="20" alt=""> German (27)</summary>
 
 - <img src="assets/flags/de.svg" width="20" alt=""> [Monolingual](https://github.com/6801318d8d/inkdict/releases/tag/dict-de-de-20261201) (2026-12-01 dump)
 - <img src="assets/flags/eu.svg" width="20" alt=""> [German-Basque](https://github.com/6801318d8d/inkdict/releases/tag/dict-de-eu-20261201) (2026-12-01 dump)
@@ -296,6 +314,7 @@ The list below links each published dictionary to its release; the workflow upda
 - <img src="assets/flags/en.svg" width="20" alt=""> [German-English](https://github.com/6801318d8d/inkdict/releases/tag/dict-de-en-20261201) (2026-12-01 dump)
 - <img src="assets/flags/eo.svg" width="20" alt=""> [German-Esperanto](https://github.com/6801318d8d/inkdict/releases/tag/dict-de-eo-20261201) (2026-12-01 dump)
 - <img src="assets/flags/fi.svg" width="20" alt=""> [German-Finnish](https://github.com/6801318d8d/inkdict/releases/tag/dict-de-fi-20261201) (2026-12-01 dump)
+- <img src="assets/flags/fr.svg" width="20" alt=""> [German-French](https://github.com/6801318d8d/inkdict/releases/tag/dict-de-fr-20261201) (2026-12-01 dump)
 - <img src="assets/flags/el.svg" width="20" alt=""> [German-Greek](https://github.com/6801318d8d/inkdict/releases/tag/dict-de-el-20261201) (2026-12-01 dump)
 - <img src="assets/flags/it.svg" width="20" alt=""> [German-Italian](https://github.com/6801318d8d/inkdict/releases/tag/dict-de-it-20261201) (2026-12-01 dump)
 - <img src="assets/flags/ja.svg" width="20" alt=""> [German-Japanese](https://github.com/6801318d8d/inkdict/releases/tag/dict-de-ja-20261201) (2026-12-01 dump)
@@ -310,11 +329,12 @@ The list below links each published dictionary to its release; the workflow upda
 - <img src="assets/flags/es.svg" width="20" alt=""> [German-Spanish](https://github.com/6801318d8d/inkdict/releases/tag/dict-de-es-20261201) (2026-12-01 dump)
 - <img src="assets/flags/sv.svg" width="20" alt=""> [German-Swedish](https://github.com/6801318d8d/inkdict/releases/tag/dict-de-sv-20261201) (2026-12-01 dump)
 - <img src="assets/flags/th.svg" width="20" alt=""> [German-Thai](https://github.com/6801318d8d/inkdict/releases/tag/dict-de-th-20261201) (2026-12-01 dump)
+- <img src="assets/flags/tr.svg" width="20" alt=""> [German-Turkish](https://github.com/6801318d8d/inkdict/releases/tag/dict-de-tr-20261201) (2026-12-01 dump)
 - <img src="assets/flags/uk.svg" width="20" alt=""> [German-Ukrainian](https://github.com/6801318d8d/inkdict/releases/tag/dict-de-uk-20261201) (2026-12-01 dump)
 
 </details>
 
-<details><summary><img src="assets/flags/el.svg" width="20" alt=""> Greek (12)</summary>
+<details><summary><img src="assets/flags/el.svg" width="20" alt=""> Greek (13)</summary>
 
 - <img src="assets/flags/el.svg" width="20" alt=""> [Monolingual](https://github.com/6801318d8d/inkdict/releases/tag/dict-el-el-20261201) (2026-12-01 dump)
 - <img src="assets/flags/cs.svg" width="20" alt=""> [Greek-Czech](https://github.com/6801318d8d/inkdict/releases/tag/dict-el-cs-20261201) (2026-12-01 dump)
@@ -322,6 +342,7 @@ The list below links each published dictionary to its release; the workflow upda
 - <img src="assets/flags/en.svg" width="20" alt=""> [Greek-English](https://github.com/6801318d8d/inkdict/releases/tag/dict-el-en-20261201) (2026-12-01 dump)
 - <img src="assets/flags/eo.svg" width="20" alt=""> [Greek-Esperanto](https://github.com/6801318d8d/inkdict/releases/tag/dict-el-eo-20261201) (2026-12-01 dump)
 - <img src="assets/flags/fi.svg" width="20" alt=""> [Greek-Finnish](https://github.com/6801318d8d/inkdict/releases/tag/dict-el-fi-20261201) (2026-12-01 dump)
+- <img src="assets/flags/fr.svg" width="20" alt=""> [Greek-French](https://github.com/6801318d8d/inkdict/releases/tag/dict-el-fr-20261201) (2026-12-01 dump)
 - <img src="assets/flags/ja.svg" width="20" alt=""> [Greek-Japanese](https://github.com/6801318d8d/inkdict/releases/tag/dict-el-ja-20261201) (2026-12-01 dump)
 - <img src="assets/flags/lt.svg" width="20" alt=""> [Greek-Lithuanian](https://github.com/6801318d8d/inkdict/releases/tag/dict-el-lt-20261201) (2026-12-01 dump)
 - <img src="assets/flags/mg.svg" width="20" alt=""> [Greek-Malagasy](https://github.com/6801318d8d/inkdict/releases/tag/dict-el-mg-20261201) (2026-12-01 dump)
@@ -331,7 +352,7 @@ The list below links each published dictionary to its release; the workflow upda
 
 </details>
 
-<details><summary><img src="assets/flags/it.svg" width="20" alt=""> Italian (22)</summary>
+<details><summary><img src="assets/flags/it.svg" width="20" alt=""> Italian (24)</summary>
 
 - <img src="assets/flags/it.svg" width="20" alt=""> [Monolingual](https://github.com/6801318d8d/inkdict/releases/tag/dict-it-it-20261201) (2026-12-01 dump)
 - <img src="assets/flags/eu.svg" width="20" alt=""> [Italian-Basque](https://github.com/6801318d8d/inkdict/releases/tag/dict-it-eu-20261201) (2026-12-01 dump)
@@ -342,6 +363,7 @@ The list below links each published dictionary to its release; the workflow upda
 - <img src="assets/flags/en.svg" width="20" alt=""> [Italian-English](https://github.com/6801318d8d/inkdict/releases/tag/dict-it-en-20261201) (2026-12-01 dump)
 - <img src="assets/flags/eo.svg" width="20" alt=""> [Italian-Esperanto](https://github.com/6801318d8d/inkdict/releases/tag/dict-it-eo-20261201) (2026-12-01 dump)
 - <img src="assets/flags/fi.svg" width="20" alt=""> [Italian-Finnish](https://github.com/6801318d8d/inkdict/releases/tag/dict-it-fi-20261201) (2026-12-01 dump)
+- <img src="assets/flags/fr.svg" width="20" alt=""> [Italian-French](https://github.com/6801318d8d/inkdict/releases/tag/dict-it-fr-20261201) (2026-12-01 dump)
 - <img src="assets/flags/de.svg" width="20" alt=""> [Italian-German](https://github.com/6801318d8d/inkdict/releases/tag/dict-it-de-20261201) (2026-12-01 dump)
 - <img src="assets/flags/el.svg" width="20" alt=""> [Italian-Greek](https://github.com/6801318d8d/inkdict/releases/tag/dict-it-el-20261201) (2026-12-01 dump)
 - <img src="assets/flags/ja.svg" width="20" alt=""> [Italian-Japanese](https://github.com/6801318d8d/inkdict/releases/tag/dict-it-ja-20261201) (2026-12-01 dump)
@@ -355,10 +377,11 @@ The list below links each published dictionary to its release; the workflow upda
 - <img src="assets/flags/es.svg" width="20" alt=""> [Italian-Spanish](https://github.com/6801318d8d/inkdict/releases/tag/dict-it-es-20261201) (2026-12-01 dump)
 - <img src="assets/flags/sv.svg" width="20" alt=""> [Italian-Swedish](https://github.com/6801318d8d/inkdict/releases/tag/dict-it-sv-20261201) (2026-12-01 dump)
 - <img src="assets/flags/th.svg" width="20" alt=""> [Italian-Thai](https://github.com/6801318d8d/inkdict/releases/tag/dict-it-th-20261201) (2026-12-01 dump)
+- <img src="assets/flags/tr.svg" width="20" alt=""> [Italian-Turkish](https://github.com/6801318d8d/inkdict/releases/tag/dict-it-tr-20261201) (2026-12-01 dump)
 
 </details>
 
-<details><summary><img src="assets/flags/ja.svg" width="20" alt=""> Japanese (16)</summary>
+<details><summary><img src="assets/flags/ja.svg" width="20" alt=""> Japanese (18)</summary>
 
 - <img src="assets/flags/ja.svg" width="20" alt=""> [Monolingual](https://github.com/6801318d8d/inkdict/releases/tag/dict-ja-ja-20261201) (2026-12-01 dump)
 - <img src="assets/flags/zh.svg" width="20" alt=""> [Japanese-Chinese](https://github.com/6801318d8d/inkdict/releases/tag/dict-ja-zh-20261201) (2026-12-01 dump)
@@ -366,6 +389,7 @@ The list below links each published dictionary to its release; the workflow upda
 - <img src="assets/flags/nl.svg" width="20" alt=""> [Japanese-Dutch](https://github.com/6801318d8d/inkdict/releases/tag/dict-ja-nl-20261201) (2026-12-01 dump)
 - <img src="assets/flags/en.svg" width="20" alt=""> [Japanese-English](https://github.com/6801318d8d/inkdict/releases/tag/dict-ja-en-20261201) (2026-12-01 dump)
 - <img src="assets/flags/fi.svg" width="20" alt=""> [Japanese-Finnish](https://github.com/6801318d8d/inkdict/releases/tag/dict-ja-fi-20261201) (2026-12-01 dump)
+- <img src="assets/flags/fr.svg" width="20" alt=""> [Japanese-French](https://github.com/6801318d8d/inkdict/releases/tag/dict-ja-fr-20261201) (2026-12-01 dump)
 - <img src="assets/flags/el.svg" width="20" alt=""> [Japanese-Greek](https://github.com/6801318d8d/inkdict/releases/tag/dict-ja-el-20261201) (2026-12-01 dump)
 - <img src="assets/flags/it.svg" width="20" alt=""> [Japanese-Italian](https://github.com/6801318d8d/inkdict/releases/tag/dict-ja-it-20261201) (2026-12-01 dump)
 - <img src="assets/flags/ko.svg" width="20" alt=""> [Japanese-Korean](https://github.com/6801318d8d/inkdict/releases/tag/dict-ja-ko-20261201) (2026-12-01 dump)
@@ -376,10 +400,11 @@ The list below links each published dictionary to its release; the workflow upda
 - <img src="assets/flags/ro.svg" width="20" alt=""> [Japanese-Romanian](https://github.com/6801318d8d/inkdict/releases/tag/dict-ja-ro-20261201) (2026-12-01 dump)
 - <img src="assets/flags/ru.svg" width="20" alt=""> [Japanese-Russian](https://github.com/6801318d8d/inkdict/releases/tag/dict-ja-ru-20261201) (2026-12-01 dump)
 - <img src="assets/flags/sv.svg" width="20" alt=""> [Japanese-Swedish](https://github.com/6801318d8d/inkdict/releases/tag/dict-ja-sv-20261201) (2026-12-01 dump)
+- <img src="assets/flags/tr.svg" width="20" alt=""> [Japanese-Turkish](https://github.com/6801318d8d/inkdict/releases/tag/dict-ja-tr-20261201) (2026-12-01 dump)
 
 </details>
 
-<details><summary><img src="assets/flags/ko.svg" width="20" alt=""> Korean (10)</summary>
+<details><summary><img src="assets/flags/ko.svg" width="20" alt=""> Korean (11)</summary>
 
 - <img src="assets/flags/ko.svg" width="20" alt=""> [Monolingual](https://github.com/6801318d8d/inkdict/releases/tag/dict-ko-ko-20261201) (2026-12-01 dump)
 - <img src="assets/flags/zh.svg" width="20" alt=""> [Korean-Chinese](https://github.com/6801318d8d/inkdict/releases/tag/dict-ko-zh-20261201) (2026-12-01 dump)
@@ -391,10 +416,11 @@ The list below links each published dictionary to its release; the workflow upda
 - <img src="assets/flags/pl.svg" width="20" alt=""> [Korean-Polish](https://github.com/6801318d8d/inkdict/releases/tag/dict-ko-pl-20261201) (2026-12-01 dump)
 - <img src="assets/flags/pt.svg" width="20" alt=""> [Korean-Portuguese](https://github.com/6801318d8d/inkdict/releases/tag/dict-ko-pt-20261201) (2026-12-01 dump)
 - <img src="assets/flags/ru.svg" width="20" alt=""> [Korean-Russian](https://github.com/6801318d8d/inkdict/releases/tag/dict-ko-ru-20261201) (2026-12-01 dump)
+- <img src="assets/flags/tr.svg" width="20" alt=""> [Korean-Turkish](https://github.com/6801318d8d/inkdict/releases/tag/dict-ko-tr-20261201) (2026-12-01 dump)
 
 </details>
 
-<details><summary><img src="assets/flags/la.svg" width="20" alt=""> Latin (22)</summary>
+<details><summary><img src="assets/flags/la.svg" width="20" alt=""> Latin (24)</summary>
 
 - <img src="assets/flags/la.svg" width="20" alt=""> [Monolingual](https://github.com/6801318d8d/inkdict/releases/tag/dict-la-la-20261201) (2026-12-01 dump)
 - <img src="assets/flags/ca.svg" width="20" alt=""> [Latin-Catalan](https://github.com/6801318d8d/inkdict/releases/tag/dict-la-ca-20261201) (2026-12-01 dump)
@@ -404,6 +430,7 @@ The list below links each published dictionary to its release; the workflow upda
 - <img src="assets/flags/en.svg" width="20" alt=""> [Latin-English](https://github.com/6801318d8d/inkdict/releases/tag/dict-la-en-20261201) (2026-12-01 dump)
 - <img src="assets/flags/eo.svg" width="20" alt=""> [Latin-Esperanto](https://github.com/6801318d8d/inkdict/releases/tag/dict-la-eo-20261201) (2026-12-01 dump)
 - <img src="assets/flags/fi.svg" width="20" alt=""> [Latin-Finnish](https://github.com/6801318d8d/inkdict/releases/tag/dict-la-fi-20261201) (2026-12-01 dump)
+- <img src="assets/flags/fr.svg" width="20" alt=""> [Latin-French](https://github.com/6801318d8d/inkdict/releases/tag/dict-la-fr-20261201) (2026-12-01 dump)
 - <img src="assets/flags/de.svg" width="20" alt=""> [Latin-German](https://github.com/6801318d8d/inkdict/releases/tag/dict-la-de-20261201) (2026-12-01 dump)
 - <img src="assets/flags/el.svg" width="20" alt=""> [Latin-Greek](https://github.com/6801318d8d/inkdict/releases/tag/dict-la-el-20261201) (2026-12-01 dump)
 - <img src="assets/flags/it.svg" width="20" alt=""> [Latin-Italian](https://github.com/6801318d8d/inkdict/releases/tag/dict-la-it-20261201) (2026-12-01 dump)
@@ -418,6 +445,7 @@ The list below links each published dictionary to its release; the workflow upda
 - <img src="assets/flags/es.svg" width="20" alt=""> [Latin-Spanish](https://github.com/6801318d8d/inkdict/releases/tag/dict-la-es-20261201) (2026-12-01 dump)
 - <img src="assets/flags/sv.svg" width="20" alt=""> [Latin-Swedish](https://github.com/6801318d8d/inkdict/releases/tag/dict-la-sv-20261201) (2026-12-01 dump)
 - <img src="assets/flags/th.svg" width="20" alt=""> [Latin-Thai](https://github.com/6801318d8d/inkdict/releases/tag/dict-la-th-20261201) (2026-12-01 dump)
+- <img src="assets/flags/tr.svg" width="20" alt=""> [Latin-Turkish](https://github.com/6801318d8d/inkdict/releases/tag/dict-la-tr-20261201) (2026-12-01 dump)
 
 </details>
 
@@ -451,7 +479,7 @@ The list below links each published dictionary to its release; the workflow upda
 
 </details>
 
-<details><summary><img src="assets/flags/no.svg" width="20" alt=""> Norwegian (13)</summary>
+<details><summary><img src="assets/flags/no.svg" width="20" alt=""> Norwegian (14)</summary>
 
 - <img src="assets/flags/no.svg" width="20" alt=""> [Monolingual](https://github.com/6801318d8d/inkdict/releases/tag/dict-no-no-20261201) (2026-12-01 dump)
 - <img src="assets/flags/nl.svg" width="20" alt=""> [Norwegian-Dutch](https://github.com/6801318d8d/inkdict/releases/tag/dict-no-nl-20261201) (2026-12-01 dump)
@@ -466,10 +494,11 @@ The list below links each published dictionary to its release; the workflow upda
 - <img src="assets/flags/ro.svg" width="20" alt=""> [Norwegian-Romanian](https://github.com/6801318d8d/inkdict/releases/tag/dict-no-ro-20261201) (2026-12-01 dump)
 - <img src="assets/flags/ru.svg" width="20" alt=""> [Norwegian-Russian](https://github.com/6801318d8d/inkdict/releases/tag/dict-no-ru-20261201) (2026-12-01 dump)
 - <img src="assets/flags/sv.svg" width="20" alt=""> [Norwegian-Swedish](https://github.com/6801318d8d/inkdict/releases/tag/dict-no-sv-20261201) (2026-12-01 dump)
+- <img src="assets/flags/tr.svg" width="20" alt=""> [Norwegian-Turkish](https://github.com/6801318d8d/inkdict/releases/tag/dict-no-tr-20261201) (2026-12-01 dump)
 
 </details>
 
-<details><summary><img src="assets/flags/pl.svg" width="20" alt=""> Polish (21)</summary>
+<details><summary><img src="assets/flags/pl.svg" width="20" alt=""> Polish (23)</summary>
 
 - <img src="assets/flags/pl.svg" width="20" alt=""> [Monolingual](https://github.com/6801318d8d/inkdict/releases/tag/dict-pl-pl-20261201) (2026-12-01 dump)
 - <img src="assets/flags/eu.svg" width="20" alt=""> [Polish-Basque](https://github.com/6801318d8d/inkdict/releases/tag/dict-pl-eu-20261201) (2026-12-01 dump)
@@ -480,6 +509,7 @@ The list below links each published dictionary to its release; the workflow upda
 - <img src="assets/flags/en.svg" width="20" alt=""> [Polish-English](https://github.com/6801318d8d/inkdict/releases/tag/dict-pl-en-20261201) (2026-12-01 dump)
 - <img src="assets/flags/eo.svg" width="20" alt=""> [Polish-Esperanto](https://github.com/6801318d8d/inkdict/releases/tag/dict-pl-eo-20261201) (2026-12-01 dump)
 - <img src="assets/flags/fi.svg" width="20" alt=""> [Polish-Finnish](https://github.com/6801318d8d/inkdict/releases/tag/dict-pl-fi-20261201) (2026-12-01 dump)
+- <img src="assets/flags/fr.svg" width="20" alt=""> [Polish-French](https://github.com/6801318d8d/inkdict/releases/tag/dict-pl-fr-20261201) (2026-12-01 dump)
 - <img src="assets/flags/de.svg" width="20" alt=""> [Polish-German](https://github.com/6801318d8d/inkdict/releases/tag/dict-pl-de-20261201) (2026-12-01 dump)
 - <img src="assets/flags/el.svg" width="20" alt=""> [Polish-Greek](https://github.com/6801318d8d/inkdict/releases/tag/dict-pl-el-20261201) (2026-12-01 dump)
 - <img src="assets/flags/it.svg" width="20" alt=""> [Polish-Italian](https://github.com/6801318d8d/inkdict/releases/tag/dict-pl-it-20261201) (2026-12-01 dump)
@@ -492,10 +522,11 @@ The list below links each published dictionary to its release; the workflow upda
 - <img src="assets/flags/ru.svg" width="20" alt=""> [Polish-Russian](https://github.com/6801318d8d/inkdict/releases/tag/dict-pl-ru-20261201) (2026-12-01 dump)
 - <img src="assets/flags/es.svg" width="20" alt=""> [Polish-Spanish](https://github.com/6801318d8d/inkdict/releases/tag/dict-pl-es-20261201) (2026-12-01 dump)
 - <img src="assets/flags/sv.svg" width="20" alt=""> [Polish-Swedish](https://github.com/6801318d8d/inkdict/releases/tag/dict-pl-sv-20261201) (2026-12-01 dump)
+- <img src="assets/flags/tr.svg" width="20" alt=""> [Polish-Turkish](https://github.com/6801318d8d/inkdict/releases/tag/dict-pl-tr-20261201) (2026-12-01 dump)
 
 </details>
 
-<details><summary><img src="assets/flags/pt.svg" width="20" alt=""> Portuguese (20)</summary>
+<details><summary><img src="assets/flags/pt.svg" width="20" alt=""> Portuguese (21)</summary>
 
 - <img src="assets/flags/pt.svg" width="20" alt=""> [Monolingual](https://github.com/6801318d8d/inkdict/releases/tag/dict-pt-pt-20261201) (2026-12-01 dump)
 - <img src="assets/flags/zh.svg" width="20" alt=""> [Portuguese-Chinese](https://github.com/6801318d8d/inkdict/releases/tag/dict-pt-zh-20261201) (2026-12-01 dump)
@@ -503,6 +534,7 @@ The list below links each published dictionary to its release; the workflow upda
 - <img src="assets/flags/en.svg" width="20" alt=""> [Portuguese-English](https://github.com/6801318d8d/inkdict/releases/tag/dict-pt-en-20261201) (2026-12-01 dump)
 - <img src="assets/flags/eo.svg" width="20" alt=""> [Portuguese-Esperanto](https://github.com/6801318d8d/inkdict/releases/tag/dict-pt-eo-20261201) (2026-12-01 dump)
 - <img src="assets/flags/fi.svg" width="20" alt=""> [Portuguese-Finnish](https://github.com/6801318d8d/inkdict/releases/tag/dict-pt-fi-20261201) (2026-12-01 dump)
+- <img src="assets/flags/fr.svg" width="20" alt=""> [Portuguese-French](https://github.com/6801318d8d/inkdict/releases/tag/dict-pt-fr-20261201) (2026-12-01 dump)
 - <img src="assets/flags/de.svg" width="20" alt=""> [Portuguese-German](https://github.com/6801318d8d/inkdict/releases/tag/dict-pt-de-20261201) (2026-12-01 dump)
 - <img src="assets/flags/el.svg" width="20" alt=""> [Portuguese-Greek](https://github.com/6801318d8d/inkdict/releases/tag/dict-pt-el-20261201) (2026-12-01 dump)
 - <img src="assets/flags/it.svg" width="20" alt=""> [Portuguese-Italian](https://github.com/6801318d8d/inkdict/releases/tag/dict-pt-it-20261201) (2026-12-01 dump)
@@ -520,13 +552,14 @@ The list below links each published dictionary to its release; the workflow upda
 
 </details>
 
-<details><summary><img src="assets/flags/ro.svg" width="20" alt=""> Romanian (15)</summary>
+<details><summary><img src="assets/flags/ro.svg" width="20" alt=""> Romanian (16)</summary>
 
 - <img src="assets/flags/ro.svg" width="20" alt=""> [Monolingual](https://github.com/6801318d8d/inkdict/releases/tag/dict-ro-ro-20261201) (2026-12-01 dump)
 - <img src="assets/flags/ca.svg" width="20" alt=""> [Romanian-Catalan](https://github.com/6801318d8d/inkdict/releases/tag/dict-ro-ca-20261201) (2026-12-01 dump)
 - <img src="assets/flags/zh.svg" width="20" alt=""> [Romanian-Chinese](https://github.com/6801318d8d/inkdict/releases/tag/dict-ro-zh-20261201) (2026-12-01 dump)
 - <img src="assets/flags/en.svg" width="20" alt=""> [Romanian-English](https://github.com/6801318d8d/inkdict/releases/tag/dict-ro-en-20261201) (2026-12-01 dump)
 - <img src="assets/flags/fi.svg" width="20" alt=""> [Romanian-Finnish](https://github.com/6801318d8d/inkdict/releases/tag/dict-ro-fi-20261201) (2026-12-01 dump)
+- <img src="assets/flags/fr.svg" width="20" alt=""> [Romanian-French](https://github.com/6801318d8d/inkdict/releases/tag/dict-ro-fr-20261201) (2026-12-01 dump)
 - <img src="assets/flags/de.svg" width="20" alt=""> [Romanian-German](https://github.com/6801318d8d/inkdict/releases/tag/dict-ro-de-20261201) (2026-12-01 dump)
 - <img src="assets/flags/el.svg" width="20" alt=""> [Romanian-Greek](https://github.com/6801318d8d/inkdict/releases/tag/dict-ro-el-20261201) (2026-12-01 dump)
 - <img src="assets/flags/ja.svg" width="20" alt=""> [Romanian-Japanese](https://github.com/6801318d8d/inkdict/releases/tag/dict-ro-ja-20261201) (2026-12-01 dump)
@@ -540,7 +573,7 @@ The list below links each published dictionary to its release; the workflow upda
 
 </details>
 
-<details><summary><img src="assets/flags/ru.svg" width="20" alt=""> Russian (20)</summary>
+<details><summary><img src="assets/flags/ru.svg" width="20" alt=""> Russian (22)</summary>
 
 - <img src="assets/flags/ru.svg" width="20" alt=""> [Monolingual](https://github.com/6801318d8d/inkdict/releases/tag/dict-ru-ru-20261201) (2026-12-01 dump)
 - <img src="assets/flags/eu.svg" width="20" alt=""> [Russian-Basque](https://github.com/6801318d8d/inkdict/releases/tag/dict-ru-eu-20261201) (2026-12-01 dump)
@@ -549,6 +582,7 @@ The list below links each published dictionary to its release; the workflow upda
 - <img src="assets/flags/nl.svg" width="20" alt=""> [Russian-Dutch](https://github.com/6801318d8d/inkdict/releases/tag/dict-ru-nl-20261201) (2026-12-01 dump)
 - <img src="assets/flags/en.svg" width="20" alt=""> [Russian-English](https://github.com/6801318d8d/inkdict/releases/tag/dict-ru-en-20261201) (2026-12-01 dump)
 - <img src="assets/flags/fi.svg" width="20" alt=""> [Russian-Finnish](https://github.com/6801318d8d/inkdict/releases/tag/dict-ru-fi-20261201) (2026-12-01 dump)
+- <img src="assets/flags/fr.svg" width="20" alt=""> [Russian-French](https://github.com/6801318d8d/inkdict/releases/tag/dict-ru-fr-20261201) (2026-12-01 dump)
 - <img src="assets/flags/de.svg" width="20" alt=""> [Russian-German](https://github.com/6801318d8d/inkdict/releases/tag/dict-ru-de-20261201) (2026-12-01 dump)
 - <img src="assets/flags/el.svg" width="20" alt=""> [Russian-Greek](https://github.com/6801318d8d/inkdict/releases/tag/dict-ru-el-20261201) (2026-12-01 dump)
 - <img src="assets/flags/it.svg" width="20" alt=""> [Russian-Italian](https://github.com/6801318d8d/inkdict/releases/tag/dict-ru-it-20261201) (2026-12-01 dump)
@@ -561,11 +595,12 @@ The list below links each published dictionary to its release; the workflow upda
 - <img src="assets/flags/ro.svg" width="20" alt=""> [Russian-Romanian](https://github.com/6801318d8d/inkdict/releases/tag/dict-ru-ro-20261201) (2026-12-01 dump)
 - <img src="assets/flags/sv.svg" width="20" alt=""> [Russian-Swedish](https://github.com/6801318d8d/inkdict/releases/tag/dict-ru-sv-20261201) (2026-12-01 dump)
 - <img src="assets/flags/th.svg" width="20" alt=""> [Russian-Thai](https://github.com/6801318d8d/inkdict/releases/tag/dict-ru-th-20261201) (2026-12-01 dump)
+- <img src="assets/flags/tr.svg" width="20" alt=""> [Russian-Turkish](https://github.com/6801318d8d/inkdict/releases/tag/dict-ru-tr-20261201) (2026-12-01 dump)
 - <img src="assets/flags/uk.svg" width="20" alt=""> [Russian-Ukrainian](https://github.com/6801318d8d/inkdict/releases/tag/dict-ru-uk-20261201) (2026-12-01 dump)
 
 </details>
 
-<details><summary><img src="assets/flags/es.svg" width="20" alt=""> Spanish (23)</summary>
+<details><summary><img src="assets/flags/es.svg" width="20" alt=""> Spanish (25)</summary>
 
 - <img src="assets/flags/es.svg" width="20" alt=""> [Monolingual](https://github.com/6801318d8d/inkdict/releases/tag/dict-es-es-20261201) (2026-12-01 dump)
 - <img src="assets/flags/eu.svg" width="20" alt=""> [Spanish-Basque](https://github.com/6801318d8d/inkdict/releases/tag/dict-es-eu-20261201) (2026-12-01 dump)
@@ -577,6 +612,7 @@ The list below links each published dictionary to its release; the workflow upda
 - <img src="assets/flags/en.svg" width="20" alt=""> [Spanish-English](https://github.com/6801318d8d/inkdict/releases/tag/dict-es-en-20261201) (2026-12-01 dump)
 - <img src="assets/flags/eo.svg" width="20" alt=""> [Spanish-Esperanto](https://github.com/6801318d8d/inkdict/releases/tag/dict-es-eo-20261201) (2026-12-01 dump)
 - <img src="assets/flags/fi.svg" width="20" alt=""> [Spanish-Finnish](https://github.com/6801318d8d/inkdict/releases/tag/dict-es-fi-20261201) (2026-12-01 dump)
+- <img src="assets/flags/fr.svg" width="20" alt=""> [Spanish-French](https://github.com/6801318d8d/inkdict/releases/tag/dict-es-fr-20261201) (2026-12-01 dump)
 - <img src="assets/flags/de.svg" width="20" alt=""> [Spanish-German](https://github.com/6801318d8d/inkdict/releases/tag/dict-es-de-20261201) (2026-12-01 dump)
 - <img src="assets/flags/el.svg" width="20" alt=""> [Spanish-Greek](https://github.com/6801318d8d/inkdict/releases/tag/dict-es-el-20261201) (2026-12-01 dump)
 - <img src="assets/flags/it.svg" width="20" alt=""> [Spanish-Italian](https://github.com/6801318d8d/inkdict/releases/tag/dict-es-it-20261201) (2026-12-01 dump)
@@ -590,10 +626,11 @@ The list below links each published dictionary to its release; the workflow upda
 - <img src="assets/flags/ru.svg" width="20" alt=""> [Spanish-Russian](https://github.com/6801318d8d/inkdict/releases/tag/dict-es-ru-20261201) (2026-12-01 dump)
 - <img src="assets/flags/sv.svg" width="20" alt=""> [Spanish-Swedish](https://github.com/6801318d8d/inkdict/releases/tag/dict-es-sv-20261201) (2026-12-01 dump)
 - <img src="assets/flags/th.svg" width="20" alt=""> [Spanish-Thai](https://github.com/6801318d8d/inkdict/releases/tag/dict-es-th-20261201) (2026-12-01 dump)
+- <img src="assets/flags/tr.svg" width="20" alt=""> [Spanish-Turkish](https://github.com/6801318d8d/inkdict/releases/tag/dict-es-tr-20261201) (2026-12-01 dump)
 
 </details>
 
-<details><summary><img src="assets/flags/sv.svg" width="20" alt=""> Swedish (23)</summary>
+<details><summary><img src="assets/flags/sv.svg" width="20" alt=""> Swedish (25)</summary>
 
 - <img src="assets/flags/sv.svg" width="20" alt=""> [Monolingual](https://github.com/6801318d8d/inkdict/releases/tag/dict-sv-sv-20261201) (2026-12-01 dump)
 - <img src="assets/flags/ca.svg" width="20" alt=""> [Swedish-Catalan](https://github.com/6801318d8d/inkdict/releases/tag/dict-sv-ca-20261201) (2026-12-01 dump)
@@ -604,6 +641,7 @@ The list below links each published dictionary to its release; the workflow upda
 - <img src="assets/flags/en.svg" width="20" alt=""> [Swedish-English](https://github.com/6801318d8d/inkdict/releases/tag/dict-sv-en-20261201) (2026-12-01 dump)
 - <img src="assets/flags/eo.svg" width="20" alt=""> [Swedish-Esperanto](https://github.com/6801318d8d/inkdict/releases/tag/dict-sv-eo-20261201) (2026-12-01 dump)
 - <img src="assets/flags/fi.svg" width="20" alt=""> [Swedish-Finnish](https://github.com/6801318d8d/inkdict/releases/tag/dict-sv-fi-20261201) (2026-12-01 dump)
+- <img src="assets/flags/fr.svg" width="20" alt=""> [Swedish-French](https://github.com/6801318d8d/inkdict/releases/tag/dict-sv-fr-20261201) (2026-12-01 dump)
 - <img src="assets/flags/de.svg" width="20" alt=""> [Swedish-German](https://github.com/6801318d8d/inkdict/releases/tag/dict-sv-de-20261201) (2026-12-01 dump)
 - <img src="assets/flags/el.svg" width="20" alt=""> [Swedish-Greek](https://github.com/6801318d8d/inkdict/releases/tag/dict-sv-el-20261201) (2026-12-01 dump)
 - <img src="assets/flags/it.svg" width="20" alt=""> [Swedish-Italian](https://github.com/6801318d8d/inkdict/releases/tag/dict-sv-it-20261201) (2026-12-01 dump)
@@ -618,6 +656,7 @@ The list below links each published dictionary to its release; the workflow upda
 - <img src="assets/flags/ru.svg" width="20" alt=""> [Swedish-Russian](https://github.com/6801318d8d/inkdict/releases/tag/dict-sv-ru-20261201) (2026-12-01 dump)
 - <img src="assets/flags/es.svg" width="20" alt=""> [Swedish-Spanish](https://github.com/6801318d8d/inkdict/releases/tag/dict-sv-es-20261201) (2026-12-01 dump)
 - <img src="assets/flags/th.svg" width="20" alt=""> [Swedish-Thai](https://github.com/6801318d8d/inkdict/releases/tag/dict-sv-th-20261201) (2026-12-01 dump)
+- <img src="assets/flags/tr.svg" width="20" alt=""> [Swedish-Turkish](https://github.com/6801318d8d/inkdict/releases/tag/dict-sv-tr-20261201) (2026-12-01 dump)
 
 </details>
 
@@ -633,8 +672,9 @@ The list below links each published dictionary to its release; the workflow upda
 
 </details>
 
-<details><summary><img src="assets/flags/tr.svg" width="20" alt=""> Turkish (12)</summary>
+<details><summary><img src="assets/flags/tr.svg" width="20" alt=""> Turkish (13)</summary>
 
+- <img src="assets/flags/tr.svg" width="20" alt=""> [Monolingual](https://github.com/6801318d8d/inkdict/releases/tag/dict-tr-tr-20261201) (2026-12-01 dump)
 - <img src="assets/flags/zh.svg" width="20" alt=""> [Turkish-Chinese](https://github.com/6801318d8d/inkdict/releases/tag/dict-tr-zh-20261201) (2026-12-01 dump)
 - <img src="assets/flags/nl.svg" width="20" alt=""> [Turkish-Dutch](https://github.com/6801318d8d/inkdict/releases/tag/dict-tr-nl-20261201) (2026-12-01 dump)
 - <img src="assets/flags/en.svg" width="20" alt=""> [Turkish-English](https://github.com/6801318d8d/inkdict/releases/tag/dict-tr-en-20261201) (2026-12-01 dump)
@@ -650,13 +690,14 @@ The list below links each published dictionary to its release; the workflow upda
 
 </details>
 
-<details><summary><img src="assets/flags/uk.svg" width="20" alt=""> Ukrainian (13)</summary>
+<details><summary><img src="assets/flags/uk.svg" width="20" alt=""> Ukrainian (14)</summary>
 
 - <img src="assets/flags/uk.svg" width="20" alt=""> [Monolingual](https://github.com/6801318d8d/inkdict/releases/tag/dict-uk-uk-20261201) (2026-12-01 dump)
 - <img src="assets/flags/eu.svg" width="20" alt=""> [Ukrainian-Basque](https://github.com/6801318d8d/inkdict/releases/tag/dict-uk-eu-20261201) (2026-12-01 dump)
 - <img src="assets/flags/cs.svg" width="20" alt=""> [Ukrainian-Czech](https://github.com/6801318d8d/inkdict/releases/tag/dict-uk-cs-20261201) (2026-12-01 dump)
 - <img src="assets/flags/en.svg" width="20" alt=""> [Ukrainian-English](https://github.com/6801318d8d/inkdict/releases/tag/dict-uk-en-20261201) (2026-12-01 dump)
 - <img src="assets/flags/fi.svg" width="20" alt=""> [Ukrainian-Finnish](https://github.com/6801318d8d/inkdict/releases/tag/dict-uk-fi-20261201) (2026-12-01 dump)
+- <img src="assets/flags/fr.svg" width="20" alt=""> [Ukrainian-French](https://github.com/6801318d8d/inkdict/releases/tag/dict-uk-fr-20261201) (2026-12-01 dump)
 - <img src="assets/flags/de.svg" width="20" alt=""> [Ukrainian-German](https://github.com/6801318d8d/inkdict/releases/tag/dict-uk-de-20261201) (2026-12-01 dump)
 - <img src="assets/flags/ja.svg" width="20" alt=""> [Ukrainian-Japanese](https://github.com/6801318d8d/inkdict/releases/tag/dict-uk-ja-20261201) (2026-12-01 dump)
 - <img src="assets/flags/ko.svg" width="20" alt=""> [Ukrainian-Korean](https://github.com/6801318d8d/inkdict/releases/tag/dict-uk-ko-20261201) (2026-12-01 dump)
